@@ -111,6 +111,8 @@ export default defineNuxtConfig({
   },
 
   nitro: {
+    // Always a plain static site. Without this, Nitro detects Cloudflare's build machine and picks a Cloudflare preset.
+    preset: 'static',
     prerender: {
       crawlLinks: true,
       routes: [

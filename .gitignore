@@ -45,3 +45,6 @@ credentials*.json
 # Private: local Claude Code settings and notes
 .claude/settings.local.json
 CLAUDE.local.md
+
+# Cloudflare Wrangler local state
+.wrangler
