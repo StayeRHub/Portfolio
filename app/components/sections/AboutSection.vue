@@ -59,7 +59,6 @@ function toggle() {
 
 <template>
   <SectionShell id="about" index="01" file="about.md" gutter-measure="width" :title="t('about.title')">
-    <template #detail><CornerArc corner="tr" /></template>
     <div class="about">
       <div
         id="about-text"

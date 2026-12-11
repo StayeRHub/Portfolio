@@ -12,8 +12,10 @@
  * so it reads as lighting rather than an overlay. The hero zone fades out as you scroll past it.
  *
  * Colours come from CSS variables (--bg-*) and blend smoothly when the theme changes.
- * Fixed to the viewport (scrolling doesn't move it). Renders at half resolution, pauses while
- * the tab is hidden, and draws a single still frame when the settings say so (reduced motion,
+ * Fixed to the viewport (scrolling doesn't move it). Renders at half resolution (less on very
+ * large screens, see MAX_PIXELS), at most 30 frames a second on phones and low-end machines
+ * (the surface moves slowly; every frame also makes the browser redo the blur of each glass
+ * panel above it, which is what made scrolling stutter), pauses while the tab is hidden, and draws a single still frame when the settings say so (reduced motion,
  * performance mode, or the animated background switched off). Emits `unavailable`
  * when WebGL can't run, so the parent can show a still fallback.
  */
@@ -27,6 +29,15 @@ const colorMode = useColorMode()
 const { animateBackground } = useSettings()
 
 const RESOLUTION_SCALE = 0.5
+// Upper bound on drawn pixels: a 4K screen at half scale would be 2M pixels a frame for a
+// surface that is soft anyway (the browser stretches it).
+const MAX_PIXELS = 600_000
+
+/** Phones, tablets and machines with few cores: cap the surface at 30 fps. */
+function lowPower() {
+  const cores = navigator.hardwareConcurrency || 4
+  return matchMedia('(pointer: coarse)').matches || cores <= 4
+}
 
 const VERTEX = /* glsl */ `
 attribute vec2 aPosition;
@@ -265,14 +276,28 @@ function start(el: HTMLCanvasElement): (() => void) | undefined {
   const pointer = { x: 0.6, y: 0.5, tx: 0.6, ty: 0.5, press: 0, energy: 0 }
 
   let frame = 0
+  // Minimum time between drawn frames (a little under 1/30 s, so a 60 Hz display draws every
+  // other frame rather than skipping irregularly).
+  const minFrameMs = lowPower() ? 1000 / 30 - 4 : 0
+  let lastDrawn = 0
   let startedAt = performance.now()
   let pausedAt = 0
   let last = startedAt
 
+  // Sized from the canvas box itself (the large viewport, see AppBackground), so a phone's
+  // toolbar sliding in and out doesn't reallocate the drawing buffer while scrolling.
+  // Returns whether the size changed (a resize clears the canvas, so it needs a redraw).
   const resize = () => {
-    el.width = Math.max(1, Math.round(window.innerWidth * RESOLUTION_SCALE))
-    el.height = Math.max(1, Math.round(window.innerHeight * RESOLUTION_SCALE))
-    gl.viewport(0, 0, el.width, el.height)
+    const width = el.clientWidth || window.innerWidth
+    const height = el.clientHeight || window.innerHeight
+    const scale = Math.min(RESOLUTION_SCALE, Math.sqrt(MAX_PIXELS / (width * height)))
+    const w = Math.max(1, Math.round(width * scale))
+    const h = Math.max(1, Math.round(height * scale))
+    if (w === el.width && h === el.height) return false
+    el.width = w
+    el.height = h
+    gl.viewport(0, 0, w, h)
+    return true
   }
 
   const lerp = (a: number, b: number, k: number) => a + (b - a) * k
@@ -308,6 +333,11 @@ function start(el: HTMLCanvasElement): (() => void) | undefined {
 
   const tick = (now: number) => {
     frame = 0
+    if (minFrameMs && now - lastDrawn < minFrameMs) {
+      if (!still() && !document.hidden) frame = requestAnimationFrame(tick)
+      return
+    }
+    lastDrawn = now
     const dt = Math.min(Math.max(now - last, 0) / 1000, 0.1)
     last = now
 
@@ -347,11 +377,20 @@ function start(el: HTMLCanvasElement): (() => void) | undefined {
     pointer.ty = y
   }
   const onResize = () => {
-    resize()
+    if (!resize()) return
+    // The resize cleared the canvas: draw now rather than wait for the next tick.
     if (still()) drawStill()
+    else draw((performance.now() - startedAt) / 1000)
   }
+  const resizeObserver = new ResizeObserver(onResize)
+  // A still surface still follows the scroll (the hero calm zone): redraw once per frame at most.
+  let scrollFrame = 0
   const onScroll = () => {
-    if (still()) drawStill()
+    if (!still() || scrollFrame) return
+    scrollFrame = requestAnimationFrame(() => {
+      scrollFrame = 0
+      if (still()) drawStill()
+    })
   }
   const onVisibility = () => {
     if (document.hidden) {
@@ -378,7 +417,7 @@ function start(el: HTMLCanvasElement): (() => void) | undefined {
 
   resize()
   run()
-  window.addEventListener('resize', onResize, { passive: true })
+  resizeObserver.observe(el)
   window.addEventListener('pointermove', onPointer, { passive: true })
   window.addEventListener('scroll', onScroll, { passive: true })
   document.addEventListener('visibilitychange', onVisibility)
@@ -400,8 +439,9 @@ function start(el: HTMLCanvasElement): (() => void) | undefined {
 
   const teardown = (releaseContext = true) => {
     cancelAnimationFrame(frame)
+    cancelAnimationFrame(scrollFrame)
     stopThemeWatch()
-    window.removeEventListener('resize', onResize)
+    resizeObserver.disconnect()
     window.removeEventListener('pointermove', onPointer)
     window.removeEventListener('scroll', onScroll)
     document.removeEventListener('visibilitychange', onVisibility)

@@ -171,6 +171,16 @@ html.light {
   }
 }
 
+/* Phones and tablets: a smaller blur radius on the panels. The browser redoes each panel's blur
+   on every scrolled frame, and on a phone a panel fills most of the screen. */
+@media (pointer: coarse) {
+  :root,
+  html.dark,
+  html.light {
+    --panel-blur: 14px;
+  }
+}
+
 /* Scale everything up on very large screens. */
 @media (min-width: 120rem) {
   html {
@@ -593,6 +603,17 @@ html.is-loading :is(.header, .indicator, #main, .footer, .scrollbar) {
 }
 
 /* ==========================================================================
+   Off-screen sections (see plugins/offscreen.client.ts): endless decorative animations pause
+   while their section is out of view, so they don't repaint unseen.
+   ========================================================================== */
+
+.is-offscreen *,
+.is-offscreen *::before,
+.is-offscreen *::after {
+  animation-play-state: paused !important;
+}
+
+/* ==========================================================================
    Settings (classes on <html>, see composables/useSettings.ts)
    ========================================================================== */
 
@@ -637,9 +658,16 @@ html.text-lg {
   }
 }
 
-/* Performance mode: glass keeps its frost but skips the refraction filter. */
+/* Performance mode: glass keeps its frost but skips the refraction filter, and the large content
+   panels drop the live blur for a denser tint (the costliest effect while scrolling). */
 html.perf .glass::after {
   backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+}
+
+html.perf .panel {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  background: color-mix(in srgb, var(--bg) 84%, transparent);
 }
 
 html.perf .bg__grain {

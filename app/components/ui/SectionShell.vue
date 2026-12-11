@@ -33,17 +33,30 @@ const titleParts = computed(() => {
         class="shell__dim"
         :offset="measure === 'left' ? '-2.5rem' : 'calc(100% + 2.5rem)'"
       />
-      <div v-reveal.scale class="card panel shell">
-        <!-- Each section adds its own small detail (a corner arc, a tag, a mark…) here. -->
-        <slot name="detail" />
-        <header v-reveal class="shell__head">
-          <span class="label"><span class="accent">{{ index }}</span> — {{ file }}</span>
-          <h2 :id="`${id}-title`" class="shell__title">
-            {{ titleParts.head ? `${titleParts.head} ` : '' }}<span class="metal">{{ titleParts.last }}</span>
-          </h2>
-        </header>
-        <slot />
-      </div>
+      <!-- One glowing line keeps travelling round every section card's border. -->
+      <TraceBox
+        v-reveal.scale
+        class="card panel"
+        :animated-only-on-hover="false"
+        :line-count="1"
+        :speed="150"
+        line-width="320px"
+        border-width="2px"
+        line-color="var(--shell-trace)"
+        highlight-color="var(--shell-trace-hi)"
+      >
+        <div class="shell">
+          <!-- Each section can add its own small detail (a tag, a mark…) here. -->
+          <slot name="detail" />
+          <header v-reveal class="shell__head">
+            <span class="label"><span class="accent">{{ index }}</span> — {{ file }}</span>
+            <h2 :id="`${id}-title`" class="shell__title">
+              {{ titleParts.head ? `${titleParts.head} ` : '' }}<span class="metal">{{ titleParts.last }}</span>
+            </h2>
+          </header>
+          <slot />
+        </div>
+      </TraceBox>
     </div>
   </section>
 </template>
@@ -60,7 +73,20 @@ const titleParts = computed(() => {
   }
 }
 
+/* The trace's colours: steel with a light glint on the dark theme, plain white on the light one
+   (the shared --trace-hi is dark there, for the small cards). */
+.frame {
+  --shell-trace: var(--trace);
+  --shell-trace-hi: var(--trace-hi);
+}
+
+html.light .frame {
+  --shell-trace: rgb(255 255 255 / 0.85);
+  --shell-trace-hi: #fff;
+}
+
 .shell {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: clamp(2.5rem, 5vw, 3.5rem);

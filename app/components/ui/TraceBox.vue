@@ -190,7 +190,7 @@ onBeforeUnmount(() => observer?.disconnect())
   animation-delay: calc(var(--trace-duration) * var(--i) / var(--trace-count) * -1);
 }
 
-.only-hover:not(:hover):not(:focus-within) .trace-segment {
+.only-hover:not(:hover):not(:focus-within) :is(.trace-segment, .trace-ring) {
   animation-play-state: paused;
 }
 

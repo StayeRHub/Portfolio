@@ -6,7 +6,6 @@ const { t } = useI18n()
 
 <template>
   <SectionShell id="projects" index="04" file="projects.vue" measure="right" :title="t('projects.title')">
-    <template #detail><CornerArc corner="bl" /></template>
     <ul class="grid hatch well">
       <li v-for="(project, i) in projects" :key="project.id" v-reveal.scale="120 + i * 90" class="grid__item">
         <TraceBox class="trace lift" :speed="240" line-width="260px">
