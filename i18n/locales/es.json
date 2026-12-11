@@ -111,8 +111,8 @@
         "summary": "Pesa y registra los contenedores de residuos y comida a su salida, integrado con los módulos de pesaje XTREM de Gram Group, con datos fiables para controlar el desperdicio."
       },
       "portfolio": {
-        "title": "Portafolio",
-        "summary": "Este sitio. Nuxt estático, siete idiomas, sin servidor."
+        "title": "Portfolio",
+        "summary": "Mi propio portfolio, inspirado en los fondos artísticos con grano, el diseño de Apple y Tailwind."
       }
     }
   },
