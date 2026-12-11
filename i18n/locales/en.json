@@ -40,6 +40,9 @@
     "bio1": "I love building things: code, interfaces, video, photography… and above all, software that people actually use.",
     "bio2": "I'm a full-stack software engineer with 5+ years of experience building complete products: web and desktop apps, APIs, interactive kiosks, internal tools and automation. As lead developer at Spring Hotels Group I've built much of the group's digital ecosystem, including a guest app with 100,000+ registered users across 6 hotels.",
     "bio3": "Vue is my main tool and I know it in depth. I work in a team or on my own across every layer, from architecture and database to deployment, and I use AI with judgement: it speeds things up, but the value is in reviewing what it produces. Away from code: music, film, design and puzzles.",
+    "bio4": "Most of what I build runs out in the real world, not just in a browser: self-service kiosks where guests order food or check in and out on their own, with payments and room key cards; a transfers platform connected to several external transport companies; and software that talks to industrial scales to record waste. It's software used every day by guests and staff, so it has to be reliable and easy to use without a manual.",
+    "more": "Read more",
+    "less": "Show less",
     "values": {
       "location": "Canary Islands, Spain",
       "experience": "5+ years",
@@ -51,17 +54,34 @@
     "groups": {
       "frontend": "Frontend",
       "backend": "Backend & DevOps",
-      "ai": "AI"
+      "ai": "AI",
+      "other": "Other",
+      "life": "Life tools"
     }
   },
   "experience": {
     "title": "Where I've worked.",
     "present": "Now",
+    "projects": "Projects",
+    "responsibilities": "Responsibilities",
+    "more": "See more",
+    "less": "See less",
+    "extra": {
+      "internalTools": "Internal tools & automation"
+    },
     "items": {
       "springHotels": {
         "role": "Lead Full-Stack Software Engineer",
         "company": "Spring Hotels Group",
-        "summary": "Lead developer of the group's digital ecosystem: designing, building, deploying and maintaining products used every day by guests and staff across 6 hotels."
+        "summary": "Lead developer of the group's digital ecosystem: designing, building, deploying and maintaining products used every day by guests and staff across 6 hotels.",
+        "details": [
+          "Software architecture, database and API design.",
+          "Full-stack development with Vue.js, Nuxt, Node.js, Express, Prisma and SQL Server.",
+          "Third-party integrations: hardware, payments, external providers and Google Analytics.",
+          "CI/CD with GitHub Actions and automated jobs.",
+          "Integrating AI and LLMs into the product.",
+          "Working with other departments and vendors, and delivering complete projects on my own when needed."
+        ]
       }
     }
   },

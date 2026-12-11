@@ -5,7 +5,7 @@ const { t } = useI18n()
 </script>
 
 <template>
-  <SectionShell id="projects" index="04" file="projects.vue" :title="t('projects.title')">
+  <SectionShell id="projects" index="04" file="projects.vue" measure="right" :title="t('projects.title')">
     <template #detail><CornerArc corner="bl" /></template>
     <ul class="grid hatch well">
       <li v-for="(project, i) in projects" :key="project.id" v-reveal.scale="120 + i * 90" class="grid__item">

@@ -9,6 +9,10 @@ const props = defineProps<{
   index: string
   file: string
   title: string
+  /** Drawing-style dimension of the card's height, in the left or right margin (wide screens). */
+  measure?: 'left' | 'right'
+  /** Dimension on the gutter above the card (see SectionGutter). */
+  gutterMeasure?: 'width' | 'left' | 'right'
 }>()
 
 // The title's last word gets the metal gradient: one styled word per heading.
@@ -21,8 +25,14 @@ const titleParts = computed(() => {
 
 <template>
   <section :id="id" class="section" :aria-labelledby="`${id}-title`">
-    <SectionGutter />
+    <SectionGutter :measure="gutterMeasure" />
     <div class="frame">
+      <PlanDimension
+        v-if="measure"
+        axis="y"
+        class="shell__dim"
+        :offset="measure === 'left' ? '-2.5rem' : 'calc(100% + 2.5rem)'"
+      />
       <div v-reveal.scale class="card panel shell">
         <!-- Each section adds its own small detail (a corner arc, a tag, a mark…) here. -->
         <slot name="detail" />
@@ -39,6 +49,17 @@ const titleParts = computed(() => {
 </template>
 
 <style scoped>
+/* The height dimension sits in the margin, so it shows only where there is room for it. */
+.shell__dim {
+  display: none;
+}
+
+@media (min-width: 86rem) {
+  .shell__dim {
+    display: block;
+  }
+}
+
 .shell {
   display: flex;
   flex-direction: column;

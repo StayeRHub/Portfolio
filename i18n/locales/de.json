@@ -40,6 +40,9 @@
     "bio1": "Ich erschaffe gern Dinge: Code, Interfaces, Video, Fotografie… und vor allem Software, die Menschen wirklich nutzen.",
     "bio2": "Ich bin Full-Stack-Softwareentwickler mit über 5 Jahren Erfahrung in kompletten Produkten: Web- und Desktop-Anwendungen, APIs, interaktive Kioske, interne Tools und Automatisierung. Als Lead Developer bei der Spring Hotels Group habe ich einen Großteil des digitalen Ökosystems der Gruppe gebaut, darunter eine Gäste-App mit über 100.000 registrierten Nutzern in 6 Hotels.",
     "bio3": "Vue ist mein Hauptwerkzeug, und ich kenne es in der Tiefe. Ich arbeite im Team oder allein über alle Schichten hinweg, von Architektur und Datenbank bis zum Deployment, und nutze KI mit Urteilsvermögen: Sie beschleunigt enorm, aber der Wert liegt darin, ihre Ergebnisse zu prüfen. Abseits vom Code: Musik, Film, Design und Rätsel.",
+    "bio4": "Vieles von dem, was ich baue, läuft in der echten Welt, nicht nur im Browser: Self-Service-Kioske, an denen Gäste selbst Essen bestellen oder ein- und auschecken, mit Zahlung und Zimmerkarten; eine Transferplattform, die mit mehreren externen Transportunternehmen verbunden ist; und Software, die mit Industriewaagen kommuniziert, um Abfälle zu erfassen. Diese Software nutzen Gäste und Personal jeden Tag, also muss sie zuverlässig und ohne Anleitung bedienbar sein.",
+    "more": "Mehr lesen",
+    "less": "Weniger anzeigen",
     "values": {
       "location": "Kanarische Inseln, Spanien",
       "experience": "5+ Jahre",
@@ -51,17 +54,34 @@
     "groups": {
       "frontend": "Frontend",
       "backend": "Backend & DevOps",
-      "ai": "KI"
+      "ai": "KI",
+      "other": "Sonstiges",
+      "life": "Alltag"
     }
   },
   "experience": {
     "title": "Wo ich gearbeitet habe.",
     "present": "Heute",
+    "projects": "Projekte",
+    "responsibilities": "Aufgaben",
+    "more": "Mehr anzeigen",
+    "less": "Weniger anzeigen",
+    "extra": {
+      "internalTools": "Interne Tools & Automatisierung"
+    },
     "items": {
       "springHotels": {
         "role": "Lead Full-Stack Software Engineer",
         "company": "Spring Hotels Group",
-        "summary": "Lead Developer des digitalen Ökosystems der Gruppe: Konzeption, Entwicklung, Deployment und Wartung von Produkten, die Gäste und Personal in 6 Hotels täglich nutzen."
+        "summary": "Lead Developer des digitalen Ökosystems der Gruppe: Konzeption, Entwicklung, Deployment und Wartung von Produkten, die Gäste und Personal in 6 Hotels täglich nutzen.",
+        "details": [
+          "Softwarearchitektur, Datenbank- und API-Design.",
+          "Full-Stack-Entwicklung mit Vue.js, Nuxt, Node.js, Express, Prisma und SQL Server.",
+          "Integrationen mit Drittanbietern: Hardware, Zahlungen, externe Dienstleister und Google Analytics.",
+          "CI/CD mit GitHub Actions und automatisierten Jobs.",
+          "Integration von KI und LLMs ins Produkt.",
+          "Zusammenarbeit mit anderen Abteilungen und Lieferanten sowie eigenständige Umsetzung kompletter Projekte, wenn nötig."
+        ]
       }
     }
   },

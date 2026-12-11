@@ -40,6 +40,9 @@
     "bio1": "Adoro criar coisas: código, interfaces, vídeo, fotografia… e, acima de tudo, software que as pessoas usam a sério.",
     "bio2": "Sou engenheiro de software full-stack com mais de 5 anos de experiência a criar produtos completos: aplicações web e de desktop, APIs, quiosques interativos, ferramentas internas e automação. Como programador principal no Spring Hotels Group construí grande parte do ecossistema digital do grupo, incluindo uma app para hóspedes com mais de 100 000 utilizadores registados em 6 hotéis.",
     "bio3": "O Vue é a minha ferramenta principal e conheço-o a fundo. Trabalho em equipa ou sozinho em todas as camadas, da arquitetura e base de dados à implementação em produção, e uso a IA com critério: acelera imenso, mas o valor está em saber rever o que produz. Fora do código: música, cinema, design e enigmas.",
+    "bio4": "Grande parte do que construo funciona no mundo real, não só num browser: quiosques de self-service onde os hóspedes pedem comida ou fazem check-in e check-out sozinhos, com pagamentos e cartões de quarto; uma plataforma de transfers ligada a várias empresas de transporte externas; e software que comunica com balanças industriais para registar resíduos. É software usado todos os dias por hóspedes e funcionários, por isso tem de ser fiável e fácil de usar sem manual.",
+    "more": "Ler mais",
+    "less": "Mostrar menos",
     "values": {
       "location": "Canárias, Espanha",
       "experience": "+5 anos",
@@ -51,17 +54,34 @@
     "groups": {
       "frontend": "Frontend",
       "backend": "Backend e DevOps",
-      "ai": "IA"
+      "ai": "IA",
+      "other": "Outros",
+      "life": "Dia a dia"
     }
   },
   "experience": {
     "title": "Onde trabalhei.",
     "present": "Atual",
+    "projects": "Projetos",
+    "responsibilities": "Responsabilidades",
+    "more": "Ver mais",
+    "less": "Ver menos",
+    "extra": {
+      "internalTools": "Ferramentas internas e automação"
+    },
     "items": {
       "springHotels": {
         "role": "Engenheiro de Software Full-Stack Principal",
         "company": "Spring Hotels Group",
-        "summary": "Programador principal do ecossistema digital do grupo: desenho, desenvolvimento, implementação e manutenção de produtos usados todos os dias por hóspedes e funcionários em 6 hotéis."
+        "summary": "Programador principal do ecossistema digital do grupo: desenho, desenvolvimento, implementação e manutenção de produtos usados todos os dias por hóspedes e funcionários em 6 hotéis.",
+        "details": [
+          "Arquitetura de software, design de bases de dados e APIs.",
+          "Desenvolvimento full-stack com Vue.js, Nuxt, Node.js, Express, Prisma e SQL Server.",
+          "Integrações com terceiros: hardware, pagamentos, fornecedores externos e Google Analytics.",
+          "CI/CD com GitHub Actions e jobs automatizados.",
+          "Integração de IA e LLMs no produto.",
+          "Coordenação com outros departamentos e fornecedores, e desenvolvimento de projetos completos sozinho quando necessário."
+        ]
       }
     }
   },

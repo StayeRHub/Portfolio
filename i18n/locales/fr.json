@@ -40,6 +40,9 @@
     "bio1": "J'adore créer : du code, des interfaces, de la vidéo, de la photo… et surtout des logiciels que les gens utilisent vraiment.",
     "bio2": "Je suis ingénieur logiciel full-stack avec plus de 5 ans d'expérience dans la création de produits complets : applications web et de bureau, API, bornes interactives, outils internes et automatisation. Développeur principal chez Spring Hotels Group, j'ai construit une grande partie de l'écosystème numérique du groupe, dont une application client avec plus de 100 000 utilisateurs inscrits dans 6 hôtels.",
     "bio3": "Vue est mon outil principal et je le connais en profondeur. Je travaille en équipe ou seul sur toutes les couches, de l'architecture et la base de données au déploiement, et j'utilise l'IA avec discernement : elle accélère énormément, mais la valeur est dans la relecture de ce qu'elle produit. Hors du code : musique, cinéma, design et énigmes.",
+    "bio4": "Une grande partie de ce que je construis fonctionne dans le monde réel, pas seulement dans un navigateur : des bornes en libre-service où les clients commandent à manger ou font leur check-in et check-out eux-mêmes, avec paiement et cartes-clés de chambre ; une plateforme de transferts connectée à plusieurs sociétés de transport externes ; et un logiciel qui dialogue avec des balances industrielles pour enregistrer les déchets. Ce sont des logiciels utilisés chaque jour par les clients et le personnel : ils doivent être fiables et faciles à utiliser sans mode d'emploi.",
+    "more": "Lire la suite",
+    "less": "Afficher moins",
     "values": {
       "location": "Îles Canaries, Espagne",
       "experience": "5+ ans",
@@ -51,17 +54,34 @@
     "groups": {
       "frontend": "Frontend",
       "backend": "Backend et DevOps",
-      "ai": "IA"
+      "ai": "IA",
+      "other": "Autres",
+      "life": "Au quotidien"
     }
   },
   "experience": {
     "title": "Là où j'ai travaillé.",
     "present": "Aujourd'hui",
+    "projects": "Projets",
+    "responsibilities": "Responsabilités",
+    "more": "Voir plus",
+    "less": "Voir moins",
+    "extra": {
+      "internalTools": "Outils internes et automatisation"
+    },
     "items": {
       "springHotels": {
         "role": "Ingénieur logiciel full-stack principal",
         "company": "Spring Hotels Group",
-        "summary": "Développeur principal de l'écosystème numérique du groupe : conception, développement, déploiement et maintenance de produits utilisés chaque jour par les clients et le personnel de 6 hôtels."
+        "summary": "Développeur principal de l'écosystème numérique du groupe : conception, développement, déploiement et maintenance de produits utilisés chaque jour par les clients et le personnel de 6 hôtels.",
+        "details": [
+          "Architecture logicielle, conception de bases de données et d’API.",
+          "Développement full-stack avec Vue.js, Nuxt, Node.js, Express, Prisma et SQL Server.",
+          "Intégrations tierces : matériel, paiements, prestataires externes et Google Analytics.",
+          "CI/CD avec GitHub Actions et tâches automatisées.",
+          "Intégration de l’IA et des LLM dans le produit.",
+          "Coordination avec d’autres services et fournisseurs, et réalisation de projets complets en autonomie si nécessaire."
+        ]
       }
     }
   },

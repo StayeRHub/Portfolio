@@ -6,7 +6,7 @@ export interface Skill {
 
 export interface SkillGroup {
   /** i18n key under `skills.groups.*` */
-  id: 'frontend' | 'backend' | 'ai'
+  id: 'frontend' | 'backend' | 'ai' | 'other' | 'life'
   items: Skill[]
 }
 
@@ -43,6 +43,27 @@ export const skillGroups: SkillGroup[] = [
       { name: 'MCP', icon: 'tabler:plug-connected' },
       { name: 'Prompt engineering', icon: 'tabler:prompt' },
       { name: 'AI assistants', icon: 'tabler:message-chatbot' },
+      { name: 'Chatbots', icon: 'tabler:robot' },
+    ],
+  },
+  {
+    id: 'other',
+    items: [
+      { name: 'Git', icon: 'tabler:brand-git' },
+      { name: 'GitHub', icon: 'tabler:brand-github' },
+      { name: 'GitLab', icon: 'tabler:brand-gitlab' },
+      { name: 'VS Code', icon: 'tabler:brand-vscode' },
+      { name: 'Kiosks & desktop apps', icon: 'tabler:device-desktop' },
+      { name: 'Hardware integration', icon: 'tabler:cpu' },
+      { name: 'Payments', icon: 'tabler:credit-card' },
+    ],
+  },
+  {
+    // Outside development: video editing, documents and teamwork.
+    id: 'life',
+    items: [
+      { name: 'DaVinci Resolve', icon: 'tabler:movie' },
+      { name: 'SharePoint', icon: 'tabler:brand-office' },
     ],
   },
 ]

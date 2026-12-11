@@ -19,7 +19,7 @@ onBeforeUnmount(() => observer?.disconnect())
 </script>
 
 <template>
-  <SectionShell id="skills" index="02" file="skills.ts" :title="t('skills.title')">
+  <SectionShell id="skills" index="02" file="skills.ts" measure="left" :title="t('skills.title')">
     <div class="selection">
       <i v-for="c in ['tl', 'tr', 'bl', 'br']" :key="c" class="selection__handle" :class="`is-${c}`" aria-hidden="true" />
       <span v-if="size" class="selection__size mono" aria-hidden="true">{{ size }}</span>
@@ -95,7 +95,45 @@ onBeforeUnmount(() => observer?.disconnect())
 /* Rounded cells with hatched bars showing in the gaps between them. */
 .cells {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  /* Two rows on six tracks: the first three groups take two tracks each, the last two take
+     three, so both rows fill the width. */
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.cells__item {
+  grid-column: span 2;
+}
+
+.cells__item:nth-child(n + 4) {
+  grid-column: span 3;
+}
+
+/* Medium screens: two per row, the odd one out spans the row. */
+@media (max-width: 64rem) {
+  .cells {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cells__item,
+  .cells__item:nth-child(n + 4) {
+    grid-column: span 1;
+  }
+
+  .cells__item:last-child:nth-child(odd) {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 40rem) {
+  .cells {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cells__item,
+  .cells__item:nth-child(n + 4),
+  .cells__item:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
 }
 
 /* Same radius as the card: the trace runs over the card's own border. */
