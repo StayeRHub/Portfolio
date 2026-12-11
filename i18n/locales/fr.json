@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Diogo Henrique — Ingénieur logiciel full-stack",
+    "description": "Portfolio de Diogo Henrique, ingénieur logiciel full-stack : applications web, de bureau et backends évolutifs."
+  },
+  "nav": {
+    "hero": "Accueil",
+    "about": "À propos",
+    "skills": "Compétences",
+    "experience": "Expérience",
+    "projects": "Projets",
+    "contact": "Contact",
+    "menu": "Ouvrir le menu",
+    "close": "Fermer le menu",
+    "sections": "Sections",
+    "skip": "Aller au contenu",
+    "progress": "Progression des sections",
+    "footer": "Pied de page"
+  },
+  "theme": {
+    "label": "Thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Appareil"
+  },
+  "lang": {
+    "label": "Langue"
+  },
+  "hero": {
+    "greeting": "Salut, je suis {name}.",
+    "role": "Ingénieur logiciel full-stack",
+    "ctaProjects": "Voir les projets",
+    "ctaContact": "Contact",
+    "scroll": "Défiler",
+    "intro": "Je crée des applications web, des applications de bureau et des backends évolutifs. Là depuis avant l'essor de l'IA.",
+    "alias": "alias"
+  },
+  "about": {
+    "title": "Un peu sur moi.",
+    "bio1": "J'adore créer : écrire du code, monter une vidéo, faire de la photo, concevoir une interface ou résoudre un problème qui semblait impossible. J'aime autant le processus que le résultat.",
+    "bio2": "Depuis cinq ans, je conçois, développe et maintiens des logiciels pour le web, le bureau et le mobile : outils internes, API et automatisation, de l'architecture au déploiement. Développeur principal sur plusieurs projets, je prends les décisions techniques, conçois bases de données et API, et intègre des LLM et des serveurs MCP dans de vrais produits.",
+    "values": {
+      "location": "Îles Canaries, Espagne",
+      "experience": "5 ans",
+      "focus": "Web, bureau et backend"
+    }
+  },
+  "skills": {
+    "title": "Les outils avec lesquels je construis.",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "ai": "IA"
+    }
+  },
+  "experience": {
+    "title": "Là où j'ai travaillé.",
+    "present": "Aujourd'hui",
+    "items": {
+      "springHotels": {
+        "role": "Ingénieur logiciel",
+        "company": "Spring Hotels Group",
+        "summary": "Développeur full-stack d'applications web et de bureau, axé sur l'architecture logicielle et le leadership technique."
+      }
+    }
+  },
+  "projects": {
+    "title": "Travaux choisis.",
+    "source": "Code source",
+    "live": "En ligne",
+    "items": {
+      "portfolio": {
+        "title": "Portfolio",
+        "summary": "Ce site. Nuxt statique, sept langues, sans serveur."
+      },
+      "project2": {
+        "title": "[Project name]",
+        "summary": "[One or two lines on what it does and why it matters.]"
+      },
+      "project3": {
+        "title": "[Project name]",
+        "summary": "[One or two lines on what it does and why it matters.]"
+      }
+    }
+  },
+  "contact": {
+    "title": "Construisons quelque chose.",
+    "text": "Le plus rapide pour me joindre, c'est par e-mail."
+  },
+  "footer": {
+    "rights": "© {year} {name}",
+    "top": "Retour en haut",
+    "elsewhere": "Ailleurs",
+    "email": "E-mail",
+    "siteSource": "Code source du site"
+  },
+  "settings": {
+    "title": "Réglages",
+    "open": "Ouvrir les réglages",
+    "accessibility": "Accessibilité",
+    "performance": "Performances",
+    "motion": "Animations",
+    "motionSystem": "Appareil",
+    "motionReduce": "Non",
+    "motionFull": "Oui",
+    "motionDeviceOn": "Votre appareil autorise les animations",
+    "motionDeviceOff": "Votre appareil demande moins de mouvement",
+    "textSize": "Taille du texte",
+    "textDefault": "Normale",
+    "textLarge": "Grande",
+    "contrast": "Contraste élevé",
+    "perfMode": "Mode performances",
+    "perfHint": "Fond fixe, sans distorsion du verre",
+    "background": "Fond animé",
+    "grain": "Grain",
+    "reset": "Réinitialiser"
+  }
+}

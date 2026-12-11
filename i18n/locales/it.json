@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Diogo Henrique — Ingegnere software full-stack",
+    "description": "Portfolio di Diogo Henrique, ingegnere software full-stack: applicazioni web, desktop e backend scalabili."
+  },
+  "nav": {
+    "hero": "Inizio",
+    "about": "Chi sono",
+    "skills": "Competenze",
+    "experience": "Esperienza",
+    "projects": "Progetti",
+    "contact": "Contatti",
+    "menu": "Apri il menu",
+    "close": "Chiudi il menu",
+    "sections": "Sezioni",
+    "skip": "Vai al contenuto",
+    "progress": "Avanzamento sezioni",
+    "footer": "Piè di pagina"
+  },
+  "theme": {
+    "label": "Tema",
+    "light": "Chiaro",
+    "dark": "Scuro",
+    "system": "Dispositivo"
+  },
+  "lang": {
+    "label": "Lingua"
+  },
+  "hero": {
+    "greeting": "Ciao, sono {name}.",
+    "role": "Ingegnere software full-stack",
+    "ctaProjects": "Vedi i progetti",
+    "ctaContact": "Contatti",
+    "scroll": "Scorri",
+    "intro": "Creo applicazioni web, desktop e backend scalabili. Qui da prima del boom dell'IA.",
+    "alias": "alias"
+  },
+  "about": {
+    "title": "Un po' di me.",
+    "bio1": "Amo creare cose: scrivere codice, montare un video, fotografare, progettare un'interfaccia o risolvere un problema che sembrava impossibile. Mi godo il processo tanto quanto il risultato.",
+    "bio2": "Da cinque anni progetto, sviluppo e mantengo software per web, desktop e mobile: strumenti interni, API e automazione, dall'architettura al rilascio. Come lead developer in diversi progetti prendo le decisioni tecniche, progetto database e API e integro LLM e server MCP in prodotti reali.",
+    "values": {
+      "location": "Isole Canarie, Spagna",
+      "experience": "5 anni",
+      "focus": "Web, desktop e backend"
+    }
+  },
+  "skills": {
+    "title": "Gli strumenti con cui costruisco.",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "ai": "IA"
+    }
+  },
+  "experience": {
+    "title": "Dove ho lavorato.",
+    "present": "Oggi",
+    "items": {
+      "springHotels": {
+        "role": "Ingegnere software",
+        "company": "Spring Hotels Group",
+        "summary": "Sviluppatore full-stack di applicazioni web e desktop, con focus su architettura software e leadership tecnica."
+      }
+    }
+  },
+  "projects": {
+    "title": "Lavori selezionati.",
+    "source": "Codice",
+    "live": "Online",
+    "items": {
+      "portfolio": {
+        "title": "Portfolio",
+        "summary": "Questo sito. Nuxt statico, sette lingue, nessun server."
+      },
+      "project2": {
+        "title": "[Project name]",
+        "summary": "[One or two lines on what it does and why it matters.]"
+      },
+      "project3": {
+        "title": "[Project name]",
+        "summary": "[One or two lines on what it does and why it matters.]"
+      }
+    }
+  },
+  "contact": {
+    "title": "Costruiamo qualcosa.",
+    "text": "Il modo più rapido per contattarmi è via e-mail."
+  },
+  "footer": {
+    "rights": "© {year} {name}",
+    "top": "Torna su",
+    "elsewhere": "Altrove",
+    "email": "Email",
+    "siteSource": "Codice del sito"
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "open": "Apri impostazioni",
+    "accessibility": "Accessibilità",
+    "performance": "Prestazioni",
+    "motion": "Animazioni",
+    "motionSystem": "Dispositivo",
+    "motionReduce": "No",
+    "motionFull": "Sì",
+    "motionDeviceOn": "Il tuo dispositivo consente le animazioni",
+    "motionDeviceOff": "Il tuo dispositivo chiede meno movimento",
+    "textSize": "Dimensione del testo",
+    "textDefault": "Normale",
+    "textLarge": "Grande",
+    "contrast": "Contrasto elevato",
+    "perfMode": "Modalità prestazioni",
+    "perfHint": "Sfondo fermo, nessuna distorsione del vetro",
+    "background": "Sfondo animato",
+    "grain": "Grana",
+    "reset": "Ripristina"
+  }
+}

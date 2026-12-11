@@ -1,0 +1,667 @@
+/* ==========================================================================
+   Design tokens
+   ========================================================================== */
+
+:root {
+  --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, 'SFMono-Regular', monospace;
+
+  --frame: 75rem;
+  --edge: 1.5rem;
+  --header-offset: 5rem;
+
+  /* Smooth decelerating curves, no overshoot. */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft-spring: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --radius-lg: 1.5rem;
+  --radius-md: 1rem;
+  --radius-sm: 0.375rem;
+}
+
+/* Animatable glass visibility (see .glass): fading this instead of `opacity` keeps the blur
+   working during the fade. Opacity below 1 on an element stops the blur of anything inside it. */
+@property --glass-o {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 1;
+}
+
+/* Dark is the default palette, so the page is right even before the theme class lands. */
+:root,
+html.dark {
+  color-scheme: dark;
+
+  --bg: #07090c;
+  --text: #e9eef3;
+  --muted: #a9b5c3;
+  /* Deep steel blue (not pale): details, labels, links. */
+  --accent: #7c9fd2;
+  /* Orange: only for values in code (strings in the code windows). Details elsewhere use
+     white and the steel blue. */
+  --warm: #ff8a3d;
+  /* The traveling line of TraceBox: steel blue with a white-hot middle. */
+  --trace: #86a8d8;
+  --trace-hi: #f2f7fc;
+  --muted-strong: #d2dae4;
+  --line: rgb(200 215 235 / 0.16);
+  --line-strong: rgb(200 215 235 / 0.3);
+  --surface: rgb(157 180 212 / 0.04);
+  --surface-strong: rgb(157 180 212 / 0.08);
+  --shadow: rgb(0 2 6 / 0.6);
+  --hatch: rgb(200 215 235 / 0.13);
+  /* Cards inside a section (opaque enough to hide the hatching behind them). */
+  --cell-bg: rgb(13 17 23 / 0.72);
+  --cell-bg-hover: rgb(20 26 34 / 0.8);
+
+  /* Content panels: liquid glass over the background, tinted just enough for the text. */
+  --panel: rgb(7 9 12 / 0.5);
+  --panel-blur: 22px;
+
+  /* Base for controls that sit straight on the background (hero buttons). */
+  --control-bg: rgb(7 9 12 / 0.55);
+
+  /* Metallic text gradient */
+  --metal-1: #e9eef3;
+  --metal-2: #7aa2e0;
+  --metal-3: #f6f9fc;
+  --metal-4: #4f7cc4;
+  --metal-5: #a9c4ea;
+
+  /* Liquid glass: dark, frosted tint for contrast; a faint rim, never a bright border. */
+  --glass-1: rgb(26 34 46 / 0.55);
+  --glass-2: rgb(8 11 16 / 0.62);
+  --glass-hi: rgb(255 255 255 / 0.16);
+  --glass-hi-2: rgb(200 220 245 / 0.07);
+  --glass-glow: rgb(120 150 190 / 0.05);
+  --glass-rim-1: rgb(220 232 246 / 0.2);
+  --glass-rim-2: rgb(200 216 236 / 0.07);
+  --glass-rim-3: rgb(200 216 236 / 0.03);
+  --glass-menu-1: rgb(26 34 46 / 0.72);
+  --glass-menu-2: rgb(8 11 16 / 0.8);
+  --track: rgb(0 0 0 / 0.28);
+  --thumb: linear-gradient(180deg, rgb(220 232 246 / 0.28), rgb(157 180 212 / 0.12));
+
+  /* Background surface (read by BackgroundShader.client.vue): black, metallic blue, white. */
+  --bg-black: #020304;
+  --bg-steel-deep: #1a2c46;
+  --bg-steel: #5a82bd;
+  --bg-white: #d4e2f2;
+  --bg-exposure: 1;
+  /* Page base while the shader loads (it fades in over this). */
+  --bg-load-glow: #1d2a38;
+  /* Where UI sits (hero text, top edge, right edge) the surface's highlights are toned down,
+     toward --bg-calm-color by --bg-calm, so text and controls stay readable. */
+  --bg-calm-color: #05070a;
+  /* How dark the background gets once you scroll past the hero. */
+  --bg-dim: 0.5;
+  --bg-calm: 0.6;
+  /* Soft shadow behind text that sits straight on the background (hero): keeps it readable
+     over the bright metal without dimming the whole surface. */
+  --halo-color: rgb(4 6 9 / 0.85);
+  --grain-opacity: 0.2;
+}
+
+html.light {
+  color-scheme: light;
+
+  --bg: #dfe6ee;
+  --text: #0b1016;
+  --muted: #313c49;
+  --accent: #284e80;
+  --warm: #a4420a;
+  --trace: #33598a;
+  --trace-hi: #0b1016;
+  --muted-strong: #1f2833;
+  --line: rgb(11 16 22 / 0.16);
+  --line-strong: rgb(11 16 22 / 0.32);
+  --surface: rgb(255 255 255 / 0.25);
+  --surface-strong: rgb(255 255 255 / 0.45);
+  --shadow: rgb(20 32 50 / 0.22);
+  --hatch: rgb(11 16 22 / 0.12);
+  --cell-bg: rgb(240 244 248 / 0.8);
+  --cell-bg-hover: rgb(250 252 254 / 0.88);
+
+  --panel: rgb(232 238 244 / 0.66);
+  --panel-blur: 22px;
+
+  --control-bg: rgb(232 238 244 / 0.6);
+
+  --metal-1: #0b1016;
+  --metal-2: #33598a;
+  --metal-3: #3a6aa8;
+  --metal-4: #1a2534;
+  --metal-5: #6f86a3;
+
+  --glass-1: rgb(250 252 254 / 0.6);
+  --glass-2: rgb(226 234 243 / 0.5);
+  --glass-hi: rgb(255 255 255 / 0.7);
+  --glass-hi-2: rgb(255 255 255 / 0.3);
+  --glass-glow: rgb(255 255 255 / 0.2);
+  --glass-rim-1: rgb(255 255 255 / 0.65);
+  --glass-rim-2: rgb(255 255 255 / 0.25);
+  --glass-rim-3: rgb(11 16 22 / 0.08);
+  --glass-menu-1: rgb(250 252 254 / 0.78);
+  --glass-menu-2: rgb(232 239 247 / 0.7);
+  --track: rgb(11 16 22 / 0.07);
+  --thumb: linear-gradient(180deg, #fff, rgb(240 245 251 / 0.9));
+
+  --bg-black: #0d1218;
+  --bg-steel-deep: #50667e;
+  --bg-steel: #9cb0c5;
+  --bg-white: #f2f6fa;
+  --bg-exposure: 1;
+  --bg-load-glow: #f2f6fa;
+  --bg-calm-color: #e6ecf2;
+  --bg-dim: 0.22;
+  --bg-calm: 0.8;
+  --halo-color: rgb(236 241 246 / 0.85);
+  --grain-opacity: 0.18;
+}
+
+@media (max-width: 47.99rem) {
+  :root {
+    --edge: 1rem;
+    --header-offset: 4.5rem;
+  }
+}
+
+/* Scale everything up on very large screens. */
+@media (min-width: 120rem) {
+  html {
+    font-size: 112.5%;
+  }
+}
+
+@media (min-width: 160rem) {
+  html {
+    font-size: 125%;
+  }
+}
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Anchors and keyboard focus never land under the fixed header. */
+  scroll-padding-top: calc(var(--header-offset) + 1rem);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  /* Plain arrow over text and containers; links and buttons set their own pointer. */
+  cursor: default;
+  min-height: 100svh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+/* The page's own scrollbar replaces the browser's (see AppScrollbar.vue), so the page gets
+   the full width. Inner scroll areas (wide code) keep a thin, quiet native one. */
+html.custom-scrollbar {
+  scrollbar-width: none;
+}
+
+html.custom-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--text) 25%, transparent) transparent;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--accent) 35%, transparent);
+}
+
+:focus-visible {
+  outline: 1px dashed var(--accent);
+  outline-offset: 4px;
+}
+
+#main {
+  position: relative;
+  z-index: 1;
+}
+
+/* Focus lands on <main> through the skip link; the jump itself is the cue, no ring needed. */
+#main:focus {
+  outline: none;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  background: var(--bg);
+  color: var(--text);
+  font: 500 0.875rem var(--font-mono);
+  transform: translateY(-200%);
+  transition: transform 0.3s var(--ease-out);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.35s;
+  animation-timing-function: ease;
+}
+
+/* ==========================================================================
+   Editor guide lines: a framed content column, and sections divided by
+   hairlines that run edge to edge with "+" marks where the lines cross.
+   ========================================================================== */
+
+.frame {
+  position: relative;
+  width: min(var(--frame), 100% - 2 * var(--edge));
+  margin-inline: auto;
+  border-inline: 1px solid var(--line);
+}
+
+.section {
+  position: relative;
+}
+
+/* Content card: a rounded, bordered panel that sits exactly on the column's guide lines. */
+.card {
+  position: relative;
+  margin-inline: -1px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+}
+
+/* Diagonal bars, like the gutters on tailwindcss.com: used in the gaps between cards. */
+.hatch {
+  background-image: repeating-linear-gradient(315deg, var(--hatch) 0 1px, transparent 0 50%);
+  background-size: 10px 10px;
+}
+
+/* A hatched well holding a grid of cards: bordered, with the cards inset from its edge by the
+   same space as between them. Its radius follows the cards'. */
+.well {
+  --well-pad: clamp(0.75rem, 1.6vw, 1.125rem);
+  gap: var(--well-pad);
+  padding: var(--well-pad);
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius-md) + var(--well-pad));
+}
+
+/* A full-bleed hairline above and below an element (used around headlines). */
+:root {
+  --fade-x: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+
+.guide-x {
+  position: relative;
+}
+
+.guide-x::before,
+.guide-x::after {
+  content: '';
+  position: absolute;
+  left: calc(50% - 50vw);
+  right: calc(50% - 50vw);
+  height: 1px;
+  background: var(--line);
+  -webkit-mask-image: var(--fade-x);
+  mask-image: var(--fade-x);
+  pointer-events: none;
+}
+
+.guide-x::before {
+  top: 0;
+}
+
+.guide-x::after {
+  bottom: 0;
+}
+
+/* ==========================================================================
+   Type helpers
+   ========================================================================== */
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+
+.warm {
+  color: var(--warm);
+}
+
+.accent {
+  color: var(--accent);
+}
+
+/* Text on the bare background: a soft halo of the page tone behind the letters. */
+.halo {
+  text-shadow:
+    0 0 2px var(--halo-color),
+    0 0 8px var(--halo-color),
+    0 0 18px var(--halo-color),
+    0 0 36px var(--halo-color);
+}
+
+/* Small mono labels (section numbers) on the see-through panels: the blue pulled a little
+   toward the text colour, so it stays readable over any part of the background. */
+.label .accent {
+  color: color-mix(in oklab, var(--accent) 70%, var(--text));
+}
+
+
+/* A section's content column, as liquid glass: frosts the background behind it (lightly
+   tinted, so the surface shows through) with a soft light along the top edge. */
+.panel {
+  background: var(--panel);
+  box-shadow:
+    inset 0 1px 0 var(--glass-hi-2),
+    inset 0 0 32px var(--glass-glow);
+  -webkit-backdrop-filter: blur(var(--panel-blur)) saturate(150%);
+  backdrop-filter: blur(var(--panel-blur)) saturate(150%);
+}
+
+.metal {
+  background: linear-gradient(
+    105deg,
+    var(--metal-1) 0%,
+    var(--metal-2) 22%,
+    var(--metal-3) 40%,
+    var(--metal-1) 55%,
+    var(--metal-4) 72%,
+    var(--metal-5) 86%,
+    var(--metal-1) 100%
+  );
+  /* Moving by exactly one tile (see the keyframes) makes the loop seamless. */
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: metal-sheen 9s linear infinite;
+}
+
+@keyframes metal-sheen {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+/* ==========================================================================
+   Liquid glass
+   Layers, back to front:
+   - ::after   the lens: frosts the backdrop, then bends it at the rim (--glass-refract, an SVG
+               displacement filter set per element by useLiquidGlass; Chromium only), plus a
+               light tint.
+   - element   inner light: highlights along the top-left and bottom-right of the rim.
+   - ::before  the 1px specular edge.
+   The tint and blur live on ::after (not on the element) so glass nested inside glass, like
+   the language menu inside the header, still blurs the page. To fade glass in or out, animate
+   --glass-o rather than opacity (opacity below 1 switches off the blur inside).
+   ========================================================================== */
+
+.glass {
+  --glass-blur: 12px;
+  position: relative;
+  isolation: isolate;
+  box-shadow:
+    inset 1.5px 1.5px 1px -1px var(--glass-hi),
+    inset -1.5px -1.5px 1px -1px var(--glass-hi-2),
+    inset 0 0 14px var(--glass-glow),
+    0 12px 32px -14px var(--shadow),
+    0 2px 6px -3px var(--shadow);
+}
+
+.glass::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  border-radius: inherit;
+  background: linear-gradient(160deg, var(--glass-1), var(--glass-2));
+  opacity: var(--glass-o);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) var(--glass-refract,) saturate(140%);
+}
+
+.glass::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(
+    135deg,
+    var(--glass-rim-1) 0%,
+    var(--glass-rim-2) 22%,
+    var(--glass-rim-3) 50%,
+    var(--glass-rim-2) 78%,
+    var(--glass-rim-1) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: var(--glass-o);
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   Pointer spotlight (v-spotlight, see plugins/spotlight.ts): a soft blue light under the
+   pointer, between the card's background and its content.
+   ========================================================================== */
+
+[data-spot] {
+  position: relative;
+  isolation: isolate;
+}
+
+[data-spot]::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: radial-gradient(
+    24rem circle at var(--spot-x, 50%) var(--spot-y, 0%),
+    color-mix(in srgb, var(--accent) 16%, transparent),
+    transparent 65%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}
+
+[data-spot]:hover::before {
+  opacity: 1;
+}
+
+/* Cards that respond to hover rise a little, slowly, without overshoot. */
+.lift {
+  transition: transform 0.5s var(--ease-out);
+}
+
+.lift:hover {
+  transform: translateY(-4px);
+}
+
+/* ==========================================================================
+   Reveal on scroll (v-reveal, see plugins/reveal.ts)
+   ========================================================================== */
+
+[data-reveal] {
+  transition:
+    opacity 0.9s var(--ease-out),
+    transform 0.9s var(--ease-out),
+    filter 0.9s var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+/* Containers (v-reveal.scale) grow into place instead of blurring in: they start slightly
+   smaller and lower, and settle a little slower than text. */
+[data-reveal='scale'] {
+  transition:
+    opacity 0.8s var(--ease-out),
+    transform 1.1s var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+@media (scripting: enabled) {
+  [data-reveal]:not([data-revealed]) {
+    opacity: 0;
+    transform: translateY(1.5rem);
+    filter: blur(8px);
+  }
+
+  [data-reveal='scale']:not([data-revealed]) {
+    transform: translateY(2.5rem) scale(0.94);
+    filter: none;
+  }
+}
+
+/* ==========================================================================
+   Intro (see utils/intro.ts and AppLoader.vue): while <html> has `is-loading`, only the
+   background and the loading line show. Then the page appears: the header and rail fade in,
+   the hero plays its own entrance, and scroll reveals start.
+   ========================================================================== */
+
+html.is-loading :is(.header, .indicator, #main, .footer, .scrollbar) {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   Settings (classes on <html>, see composables/useSettings.ts)
+   ========================================================================== */
+
+/* High contrast: stronger secondary text, lines, panels and glass, in either theme. */
+html.high-contrast {
+  --muted: var(--muted-strong);
+  --line: color-mix(in srgb, var(--text) 32%, transparent);
+  --line-strong: color-mix(in srgb, var(--text) 52%, transparent);
+  --hatch: color-mix(in srgb, var(--text) 22%, transparent);
+  --panel: color-mix(in srgb, var(--bg) 90%, transparent);
+  --cell-bg: color-mix(in srgb, var(--bg) 96%, transparent);
+  --control-bg: color-mix(in srgb, var(--bg) 85%, transparent);
+  --glass-1: color-mix(in srgb, var(--bg) 82%, transparent);
+  --glass-2: color-mix(in srgb, var(--bg) 90%, transparent);
+  --glass-menu-1: color-mix(in srgb, var(--bg) 92%, transparent);
+  --glass-menu-2: color-mix(in srgb, var(--bg) 96%, transparent);
+}
+
+/* Windows High Contrast / forced colours: gradient text would vanish; use the system colour. */
+@media (forced-colors: active) {
+  .metal {
+    background: none;
+    color: CanvasText;
+    -webkit-text-fill-color: CanvasText;
+  }
+}
+
+/* Larger text: everything is sized in rem, so scaling the root scales the page. */
+html.text-lg {
+  font-size: 112.5%;
+}
+
+@media (min-width: 120rem) {
+  html.text-lg {
+    font-size: 125%;
+  }
+}
+
+@media (min-width: 160rem) {
+  html.text-lg {
+    font-size: 137.5%;
+  }
+}
+
+/* Performance mode: glass keeps its frost but skips the refraction filter. */
+html.perf .glass::after {
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+}
+
+html.perf .bg__grain {
+  animation: none;
+}
+
+html.no-grain .bg__grain {
+  display: none;
+}
+
+/* Reduced motion (from the setting, or the device when the setting is "Device"). */
+html.reduce-motion {
+  scroll-behavior: auto;
+}
+
+html.reduce-motion *,
+html.reduce-motion *::before,
+html.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  transition-delay: 0ms !important;
+}
+
+html.reduce-motion [data-reveal]:not([data-revealed]) {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}

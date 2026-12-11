@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Diogo Henrique — Full-stack software engineer",
+    "description": "Portfolio of Diogo Henrique, full-stack software engineer: web apps, desktop apps and scalable backends."
+  },
+  "nav": {
+    "hero": "Welcome",
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contact": "Contact",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "sections": "Sections",
+    "skip": "Skip to content",
+    "progress": "Section progress",
+    "footer": "Footer"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "Device"
+  },
+  "lang": {
+    "label": "Language"
+  },
+  "hero": {
+    "greeting": "Hi, I'm {name}.",
+    "role": "Full-stack software engineer",
+    "ctaProjects": "View projects",
+    "ctaContact": "Contact",
+    "scroll": "Scroll",
+    "intro": "I build web apps, desktop apps and scalable backends. Here since before the AI boom.",
+    "alias": "also known as"
+  },
+  "about": {
+    "title": "A bit about me.",
+    "bio1": "I love making things: writing code, editing a video, taking photos, designing an interface, or cracking a problem that looked impossible. I enjoy the process as much as the result.",
+    "bio2": "I've spent five years designing, building and maintaining software for web, desktop and mobile: internal tools, APIs and automation, from architecture to deployment. As lead developer on several projects I make the technical calls, design databases and APIs, and bring LLMs and MCP servers into real products.",
+    "values": {
+      "location": "Canary Islands, Spain",
+      "experience": "5 years",
+      "focus": "Web, desktop & backend"
+    }
+  },
+  "skills": {
+    "title": "Tools I build with.",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "ai": "AI"
+    }
+  },
+  "experience": {
+    "title": "Where I've worked.",
+    "present": "Now",
+    "items": {
+      "springHotels": {
+        "role": "Software Engineer",
+        "company": "Spring Hotels Group",
+        "summary": "Full-stack developer for web and desktop applications, with a focus on software architecture and technical leadership."
+      }
+    }
+  },
+  "projects": {
+    "title": "Selected work.",
+    "source": "Source",
+    "live": "Live",
+    "items": {
+      "portfolio": {
+        "title": "Portfolio",
+        "summary": "This site. Static Nuxt, seven languages, no server."
+      },
+      "project2": {
+        "title": "[Project name]",
+        "summary": "[One or two lines on what it does and why it matters.]"
+      },
+      "project3": {
+        "title": "[Project name]",
+        "summary": "[One or two lines on what it does and why it matters.]"
+      }
+    }
+  },
+  "contact": {
+    "title": "Let's build something.",
+    "text": "The quickest way to reach me is by email."
+  },
+  "footer": {
+    "rights": "© {year} {name}",
+    "top": "Back to top",
+    "elsewhere": "Elsewhere",
+    "email": "Email",
+    "siteSource": "Site source"
+  },
+  "settings": {
+    "title": "Settings",
+    "open": "Open settings",
+    "accessibility": "Accessibility",
+    "performance": "Performance",
+    "motion": "Animations",
+    "motionSystem": "Device",
+    "motionReduce": "Off",
+    "motionFull": "On",
+    "motionDeviceOn": "Your device allows animations",
+    "motionDeviceOff": "Your device asks for less motion",
+    "textSize": "Text size",
+    "textDefault": "Default",
+    "textLarge": "Large",
+    "contrast": "High contrast",
+    "perfMode": "Performance mode",
+    "perfHint": "Still background, no glass distortion",
+    "background": "Animated background",
+    "grain": "Film grain",
+    "reset": "Reset"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Diogo Henrique — Full-Stack-Softwareentwickler",
+    "description": "Portfolio von Diogo Henrique, Full-Stack-Softwareentwickler: Web- und Desktop-Anwendungen und skalierbare Backends."
+  },
+  "nav": {
+    "hero": "Start",
+    "about": "Über mich",
+    "skills": "Fähigkeiten",
+    "experience": "Erfahrung",
+    "projects": "Projekte",
+    "contact": "Kontakt",
+    "menu": "Menü öffnen",
+    "close": "Menü schließen",
+    "sections": "Abschnitte",
+    "skip": "Zum Inhalt springen",
+    "progress": "Abschnittsfortschritt",
+    "footer": "Fußzeile"
+  },
+  "theme": {
+    "label": "Design",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "Gerät"
+  },
+  "lang": {
+    "label": "Sprache"
+  },
+  "hero": {
+    "greeting": "Hallo, ich bin {name}.",
+    "role": "Full-Stack-Softwareentwickler",
+    "ctaProjects": "Projekte ansehen",
+    "ctaContact": "Kontakt",
+    "scroll": "Scrollen",
+    "intro": "Ich entwickle Web- und Desktop-Anwendungen und skalierbare Backends. Schon dabei, bevor der KI-Boom kam.",
+    "alias": "auch bekannt als"
+  },
+  "about": {
+    "title": "Ein wenig über mich.",
+    "bio1": "Ich erschaffe gern Dinge: Code schreiben, ein Video schneiden, fotografieren, ein Interface gestalten oder ein Problem knacken, das unlösbar schien. Der Weg macht mir genauso viel Freude wie das Ergebnis.",
+    "bio2": "Seit fünf Jahren entwerfe, entwickle und betreue ich Software für Web, Desktop und Mobile: interne Tools, APIs und Automatisierung, von der Architektur bis zum Deployment. Als Lead Developer in mehreren Projekten treffe ich die technischen Entscheidungen, entwerfe Datenbanken und APIs und bringe LLMs und MCP-Server in echte Produkte.",
+    "values": {
+      "location": "Kanarische Inseln, Spanien",
+      "experience": "5 Jahre",
+      "focus": "Web, Desktop & Backend"
+    }
+  },
+  "skills": {
+    "title": "Werkzeuge, mit denen ich baue.",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "ai": "KI"
+    }
+  },
+  "experience": {
+    "title": "Wo ich gearbeitet habe.",
+    "present": "Heute",
+    "items": {
+      "springHotels": {
+        "role": "Softwareentwickler",
+        "company": "Spring Hotels Group",
+        "summary": "Full-Stack-Entwickler für Web- und Desktop-Anwendungen, mit Schwerpunkt auf Softwarearchitektur und technischer Leitung."
+      }
+    }
+  },
+  "projects": {
+    "title": "Ausgewählte Arbeiten.",
+    "source": "Quellcode",
+    "live": "Live",
+    "items": {
+      "portfolio": {
+        "title": "Portfolio",
+        "summary": "Diese Website. Statisches Nuxt, sieben Sprachen, kein Server."
+      },
+      "project2": {
+        "title": "[Project name]",
+        "summary": "[One or two lines on what it does and why it matters.]"
+      },
+      "project3": {
+        "title": "[Project name]",
+        "summary": "[One or two lines on what it does and why it matters.]"
+      }
+    }
+  },
+  "contact": {
+    "title": "Lass uns etwas bauen.",
+    "text": "Am schnellsten erreichst du mich per E-Mail."
+  },
+  "footer": {
+    "rights": "© {year} {name}",
+    "top": "Nach oben",
+    "elsewhere": "Anderswo",
+    "email": "E-Mail",
+    "siteSource": "Quellcode der Seite"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "open": "Einstellungen öffnen",
+    "accessibility": "Barrierefreiheit",
+    "performance": "Leistung",
+    "motion": "Animationen",
+    "motionSystem": "Gerät",
+    "motionReduce": "Aus",
+    "motionFull": "An",
+    "motionDeviceOn": "Dein Gerät erlaubt Animationen",
+    "motionDeviceOff": "Dein Gerät wünscht weniger Bewegung",
+    "textSize": "Textgröße",
+    "textDefault": "Normal",
+    "textLarge": "Groß",
+    "contrast": "Hoher Kontrast",
+    "perfMode": "Leistungsmodus",
+    "perfHint": "Ruhiger Hintergrund, keine Glasverzerrung",
+    "background": "Animierter Hintergrund",
+    "grain": "Filmkorn",
+    "reset": "Zurücksetzen"
+  }
+}

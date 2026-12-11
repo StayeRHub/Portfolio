@@ -1,0 +1,47 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+Thumbs.db
+.fleet
+.idea
+.eslintcache
+coverage
+
+# Local env files
+.env
+.env.*
+!.env.example
+*.local
+
+# Private: personal documents (CV/LinkedIn export with phone and email, design references)
+docs/
+
+# Private: personal editor settings
+.vscode/
+
+# Private: keys, certificates and secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+secrets/
+credentials*.json
+
+# Private: local Claude Code settings and notes
+.claude/settings.local.json
+CLAUDE.local.md
