@@ -17,8 +17,9 @@ npm run generate   # static site in .output/public
 npx nuxi typecheck
 ```
 
-The site is deployed to GitHub Pages on the custom domain https://stayerhub.dev, served from the root.
-Visitor stats come from Cloudflare Web Analytics: put the site token in `cfAnalyticsToken` in `nuxt.config.ts`.
+The site is hosted on Cloudflare Workers (static assets, config in `wrangler.jsonc`) on https://stayerhub.dev.
+Cloudflare builds and deploys every push to `main` with `npm run generate` + `npx wrangler deploy`.
+Visitor stats come from Cloudflare Web Analytics (enabled in the Cloudflare dashboard).
 
 ## Where things live
 
