@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Diogo Henrique — Ingegnere software full-stack",
-    "description": "Portfolio di Diogo Henrique, ingegnere software full-stack: applicazioni web, desktop e backend scalabili."
+    "title": "Diogo Henrique — Lead full-stack software engineer",
+    "description": "Portfolio di Diogo Henrique, lead full-stack software engineer: Vue.js, Node.js e architettura software, dall'idea alla produzione."
   },
   "nav": {
     "hero": "Inizio",
@@ -28,28 +28,29 @@
   },
   "hero": {
     "greeting": "Ciao, sono {name}.",
-    "role": "Ingegnere software full-stack",
+    "role": "Lead full-stack software engineer",
     "ctaProjects": "Vedi i progetti",
     "ctaContact": "Contatti",
     "scroll": "Scorri",
-    "intro": "Creo applicazioni web, desktop e backend scalabili. Qui da prima del boom dell'IA.",
+    "intro": "Dall'idea alla produzione: frontend, backend, API e CI/CD. Qui da prima del boom dell'IA.",
     "alias": "alias"
   },
   "about": {
     "title": "Un po' di me.",
-    "bio1": "Amo creare cose: scrivere codice, montare un video, fotografare, progettare un'interfaccia o risolvere un problema che sembrava impossibile. Mi godo il processo tanto quanto il risultato.",
-    "bio2": "Da cinque anni progetto, sviluppo e mantengo software per web, desktop e mobile: strumenti interni, API e automazione, dall'architettura al rilascio. Come lead developer in diversi progetti prendo le decisioni tecniche, progetto database e API e integro LLM e server MCP in prodotti reali.",
+    "bio1": "Amo creare cose: codice, interfacce, video, fotografia… e soprattutto software che le persone usano davvero.",
+    "bio2": "Sono un ingegnere software full-stack con oltre 5 anni di esperienza nella creazione di prodotti completi: applicazioni web e desktop, API, chioschi interattivi, strumenti interni e automazione. Come lead developer in Spring Hotels Group ho costruito gran parte dell'ecosistema digitale del gruppo, tra cui un'app per gli ospiti con oltre 100.000 utenti registrati in 6 hotel.",
+    "bio3": "Vue è il mio strumento principale e lo conosco a fondo. Lavoro in team o da solo su tutti i livelli, dall'architettura e il database al rilascio, e uso l'IA con giudizio: accelera moltissimo, ma il valore sta nel saper rivedere ciò che produce. Fuori dal codice: musica, cinema, design e enigmi.",
     "values": {
       "location": "Isole Canarie, Spagna",
-      "experience": "5 anni",
-      "focus": "Web, desktop e backend"
+      "experience": "5+ anni",
+      "focus": "Vue.js · Node.js · architettura"
     }
   },
   "skills": {
     "title": "Gli strumenti con cui costruisco.",
     "groups": {
       "frontend": "Frontend",
-      "backend": "Backend",
+      "backend": "Backend e DevOps",
       "ai": "IA"
     }
   },
@@ -58,9 +59,9 @@
     "present": "Oggi",
     "items": {
       "springHotels": {
-        "role": "Ingegnere software",
+        "role": "Lead Full-Stack Software Engineer",
         "company": "Spring Hotels Group",
-        "summary": "Sviluppatore full-stack di applicazioni web e desktop, con focus su architettura software e leadership tecnica."
+        "summary": "Lead developer dell'ecosistema digitale del gruppo: progettazione, sviluppo, rilascio e manutenzione di prodotti usati ogni giorno da ospiti e personale in 6 hotel."
       }
     }
   },
@@ -69,17 +70,29 @@
     "source": "Codice",
     "live": "Online",
     "items": {
+      "helloSpring": {
+        "title": "Hello Spring",
+        "summary": "App multi-hotel per gli ospiti con oltre 100.000 utenti registrati in 6 hotel (oltre 1.500 camere): check-in/out online, ordini F&B, prenotazioni, chat con il personale e con un assistente IA, e un back office completamente personalizzabile."
+      },
+      "fnbKiosk": {
+        "title": "Chioschi self-service F&B",
+        "summary": "Chioschi di ordinazione per i punti ristoro degli hotel: gli ospiti scelgono e ordinano cibo o prodotti da soli, senza personale, come nelle catene di fast food."
+      },
+      "checkinKiosk": {
+        "title": "Chiosco di check-in / check-out",
+        "summary": "Gli ospiti fanno check-in e check-out senza passare dalla reception, con pagamento ed emissione delle chiavi elettroniche. Collegato a Hello Spring."
+      },
+      "transfers": {
+        "title": "Piattaforma transfer",
+        "summary": "Registra e gestisce tutti i transfer degli hotel, collegata a diverse aziende di trasporto esterne. Gli ospiti vedono i propri transfer in Hello Spring."
+      },
+      "weighing": {
+        "title": "Software di pesatura",
+        "summary": "Pesa e registra i contenitori di rifiuti e cibo in uscita, integrato con i moduli di pesatura XTREM di Gram Group, per dati affidabili sugli sprechi."
+      },
       "portfolio": {
         "title": "Portfolio",
         "summary": "Questo sito. Nuxt statico, sette lingue, nessun server."
-      },
-      "project2": {
-        "title": "[Project name]",
-        "summary": "[One or two lines on what it does and why it matters.]"
-      },
-      "project3": {
-        "title": "[Project name]",
-        "summary": "[One or two lines on what it does and why it matters.]"
       }
     }
   },

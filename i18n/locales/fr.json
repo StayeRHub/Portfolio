@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Diogo Henrique — Ingénieur logiciel full-stack",
-    "description": "Portfolio de Diogo Henrique, ingénieur logiciel full-stack : applications web, de bureau et backends évolutifs."
+    "title": "Diogo Henrique — Ingénieur logiciel full-stack principal",
+    "description": "Portfolio de Diogo Henrique, ingénieur logiciel full-stack principal : Vue.js, Node.js et architecture logicielle, de l'idée à la production."
   },
   "nav": {
     "hero": "Accueil",
@@ -28,28 +28,29 @@
   },
   "hero": {
     "greeting": "Salut, je suis {name}.",
-    "role": "Ingénieur logiciel full-stack",
+    "role": "Ingénieur logiciel full-stack principal",
     "ctaProjects": "Voir les projets",
     "ctaContact": "Contact",
     "scroll": "Défiler",
-    "intro": "Je crée des applications web, des applications de bureau et des backends évolutifs. Là depuis avant l'essor de l'IA.",
+    "intro": "De l'idée à la production : frontend, backend, API et CI/CD. Là depuis avant l'essor de l'IA.",
     "alias": "alias"
   },
   "about": {
     "title": "Un peu sur moi.",
-    "bio1": "J'adore créer : écrire du code, monter une vidéo, faire de la photo, concevoir une interface ou résoudre un problème qui semblait impossible. J'aime autant le processus que le résultat.",
-    "bio2": "Depuis cinq ans, je conçois, développe et maintiens des logiciels pour le web, le bureau et le mobile : outils internes, API et automatisation, de l'architecture au déploiement. Développeur principal sur plusieurs projets, je prends les décisions techniques, conçois bases de données et API, et intègre des LLM et des serveurs MCP dans de vrais produits.",
+    "bio1": "J'adore créer : du code, des interfaces, de la vidéo, de la photo… et surtout des logiciels que les gens utilisent vraiment.",
+    "bio2": "Je suis ingénieur logiciel full-stack avec plus de 5 ans d'expérience dans la création de produits complets : applications web et de bureau, API, bornes interactives, outils internes et automatisation. Développeur principal chez Spring Hotels Group, j'ai construit une grande partie de l'écosystème numérique du groupe, dont une application client avec plus de 100 000 utilisateurs inscrits dans 6 hôtels.",
+    "bio3": "Vue est mon outil principal et je le connais en profondeur. Je travaille en équipe ou seul sur toutes les couches, de l'architecture et la base de données au déploiement, et j'utilise l'IA avec discernement : elle accélère énormément, mais la valeur est dans la relecture de ce qu'elle produit. Hors du code : musique, cinéma, design et énigmes.",
     "values": {
       "location": "Îles Canaries, Espagne",
-      "experience": "5 ans",
-      "focus": "Web, bureau et backend"
+      "experience": "5+ ans",
+      "focus": "Vue.js · Node.js · architecture"
     }
   },
   "skills": {
     "title": "Les outils avec lesquels je construis.",
     "groups": {
       "frontend": "Frontend",
-      "backend": "Backend",
+      "backend": "Backend et DevOps",
       "ai": "IA"
     }
   },
@@ -58,9 +59,9 @@
     "present": "Aujourd'hui",
     "items": {
       "springHotels": {
-        "role": "Ingénieur logiciel",
+        "role": "Ingénieur logiciel full-stack principal",
         "company": "Spring Hotels Group",
-        "summary": "Développeur full-stack d'applications web et de bureau, axé sur l'architecture logicielle et le leadership technique."
+        "summary": "Développeur principal de l'écosystème numérique du groupe : conception, développement, déploiement et maintenance de produits utilisés chaque jour par les clients et le personnel de 6 hôtels."
       }
     }
   },
@@ -69,17 +70,29 @@
     "source": "Code source",
     "live": "En ligne",
     "items": {
+      "helloSpring": {
+        "title": "Hello Spring",
+        "summary": "Application client multi-hôtels avec plus de 100 000 utilisateurs inscrits dans 6 hôtels (plus de 1 500 chambres) : check-in/out en ligne, commandes F&B, réservations, chat avec le personnel et un assistant IA, et un back-office entièrement personnalisable."
+      },
+      "fnbKiosk": {
+        "title": "Bornes de commande F&B",
+        "summary": "Bornes de commande pour la restauration des hôtels : les clients choisissent et commandent eux-mêmes, sans personnel, comme dans les chaînes de restauration rapide."
+      },
+      "checkinKiosk": {
+        "title": "Borne de check-in / check-out",
+        "summary": "Les clients font leur check-in et check-out sans passer par la réception, avec paiement et émission des cartes de chambre. Connectée à Hello Spring."
+      },
+      "transfers": {
+        "title": "Plateforme de transferts",
+        "summary": "Enregistre et pilote tous les transferts des hôtels, connectée à plusieurs sociétés de transport externes. Les clients voient leurs transferts dans Hello Spring."
+      },
+      "weighing": {
+        "title": "Logiciel de pesage",
+        "summary": "Pèse et enregistre les conteneurs de déchets et de nourriture en sortie, intégré aux modules de pesage XTREM de Gram Group, pour des données fiables sur le gaspillage."
+      },
       "portfolio": {
         "title": "Portfolio",
         "summary": "Ce site. Nuxt statique, sept langues, sans serveur."
-      },
-      "project2": {
-        "title": "[Project name]",
-        "summary": "[One or two lines on what it does and why it matters.]"
-      },
-      "project3": {
-        "title": "[Project name]",
-        "summary": "[One or two lines on what it does and why it matters.]"
       }
     }
   },

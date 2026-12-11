@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Diogo Henrique — Ingeniero de software full-stack",
-    "description": "Portfolio de Diogo Henrique, ingeniero de software full-stack: aplicaciones web, de escritorio y backends escalables."
+    "title": "Diogo Henrique — Ingeniero de software full-stack líder",
+    "description": "Portfolio de Diogo Henrique, ingeniero de software full-stack líder: Vue.js, Node.js y arquitectura de software, de la idea a producción."
   },
   "nav": {
     "hero": "Inicio",
@@ -28,28 +28,29 @@
   },
   "hero": {
     "greeting": "Hola, soy {name}.",
-    "role": "Ingeniero de software full-stack",
+    "role": "Ingeniero de software full-stack líder",
     "ctaProjects": "Ver proyectos",
     "ctaContact": "Contacto",
     "scroll": "Desliza",
-    "intro": "Creo aplicaciones web, de escritorio y backends escalables. Aquí desde antes del auge de la IA.",
+    "intro": "De la idea a producción: frontend, backend, APIs y CI/CD. Aquí desde antes del auge de la IA.",
     "alias": "también conocido como"
   },
   "about": {
     "title": "Un poco sobre mí.",
-    "bio1": "Me apasiona crear cosas: escribir código, editar un vídeo, hacer fotografía, diseñar una interfaz o resolver un problema que parecía imposible. Disfruto tanto del proceso como del resultado.",
-    "bio2": "Llevo cinco años diseñando, desarrollando y manteniendo software para web, escritorio y móvil: herramientas internas, APIs y automatización, desde la arquitectura hasta el despliegue. Como desarrollador principal en varios proyectos tomo las decisiones técnicas, diseño bases de datos y APIs, e integro LLMs y servidores MCP en productos reales.",
+    "bio1": "Me apasiona crear cosas: código, interfaces, vídeo, fotografía… y, sobre todo, software que la gente usa de verdad.",
+    "bio2": "Soy ingeniero de software full-stack con más de 5 años de experiencia creando productos completos: aplicaciones web y de escritorio, APIs, kioscos interactivos, herramientas internas y automatizaciones. Como desarrollador principal en Spring Hotels Group he construido gran parte del ecosistema digital del grupo, incluida una app para huéspedes con más de 100.000 usuarios registrados en 6 hoteles.",
+    "bio3": "Vue es mi herramienta principal y la conozco a fondo. Trabajo en equipo o en solitario cubriendo todas las capas, de la arquitectura y la base de datos al despliegue, y uso la IA con criterio: acelera muchísimo, pero el valor está en saber revisar lo que genera. Fuera del código: música, cine, diseño y acertijos.",
     "values": {
       "location": "Canarias, España",
-      "experience": "5 años",
-      "focus": "Web, escritorio y backend"
+      "experience": "+5 años",
+      "focus": "Vue.js · Node.js · arquitectura"
     }
   },
   "skills": {
     "title": "Herramientas con las que construyo.",
     "groups": {
       "frontend": "Frontend",
-      "backend": "Backend",
+      "backend": "Backend y DevOps",
       "ai": "IA"
     }
   },
@@ -58,9 +59,9 @@
     "present": "Actualidad",
     "items": {
       "springHotels": {
-        "role": "Ingeniero de software",
+        "role": "Ingeniero de Software Full-Stack Líder",
         "company": "Spring Hotels Group",
-        "summary": "Desarrollador full-stack de aplicaciones web y de escritorio, centrado en arquitectura de software y liderazgo técnico."
+        "summary": "Desarrollador principal del ecosistema digital del grupo: diseño, desarrollo, despliegue y mantenimiento de productos que usan a diario huéspedes y personal en 6 hoteles."
       }
     }
   },
@@ -69,17 +70,29 @@
     "source": "Código",
     "live": "En vivo",
     "items": {
+      "helloSpring": {
+        "title": "Hello Spring",
+        "summary": "App multi-hotel para huéspedes con más de 100.000 usuarios registrados en 6 hoteles (+1.500 habitaciones): check-in/out online, pedidos F&B, reservas, chat con el personal y con un asistente IA, y un backoffice totalmente personalizable."
+      },
+      "fnbKiosk": {
+        "title": "Tótems de autoservicio F&B",
+        "summary": "Tótems de pedido para los puntos de comida de los hoteles: los clientes eligen y piden comida o productos por sí mismos, sin personal, como en las cadenas de comida rápida."
+      },
+      "checkinKiosk": {
+        "title": "Tótem de check-in / check-out",
+        "summary": "El huésped hace el check-in y el check-out sin pasar por recepción, con pago y emisión de tarjetas de habitación. Conectado con Hello Spring."
+      },
+      "transfers": {
+        "title": "Plataforma de traslados",
+        "summary": "Registra y controla todos los traslados de los hoteles, conectada con varias empresas de transporte externas. El huésped ve sus traslados en Hello Spring."
+      },
+      "weighing": {
+        "title": "Software de pesaje",
+        "summary": "Pesa y registra los contenedores de residuos y comida a su salida, integrado con los módulos de pesaje XTREM de Gram Group, con datos fiables para controlar el desperdicio."
+      },
       "portfolio": {
         "title": "Portafolio",
         "summary": "Este sitio. Nuxt estático, siete idiomas, sin servidor."
-      },
-      "project2": {
-        "title": "[Project name]",
-        "summary": "[One or two lines on what it does and why it matters.]"
-      },
-      "project3": {
-        "title": "[Project name]",
-        "summary": "[One or two lines on what it does and why it matters.]"
       }
     }
   },

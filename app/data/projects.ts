@@ -8,8 +8,14 @@ export interface Project {
   url?: string
 }
 
-// TODO: replace the placeholders; add the text in i18n/locales/*.json.
+// Work at Spring Hotels Group (internal products: no public links), then this site.
+// Text lives in i18n/locales/*.json.
 export const projects: Project[] = [
+  { id: 'helloSpring', file: 'hello-spring/app.vue', tags: ['guest app', 'ai assistant', 'bi', 'multi-hotel'] },
+  { id: 'fnbKiosk', file: 'fnb-kiosk/order.vue', tags: ['kiosk', 'self-service', 'f&b'] },
+  { id: 'checkinKiosk', file: 'checkin-kiosk/index.vue', tags: ['kiosk', 'payments', 'key cards'] },
+  { id: 'transfers', file: 'transfers/api.ts', tags: ['platform', 'integrations'] },
+  { id: 'weighing', file: 'weighing/scale.ts', tags: ['hardware', 'xtrem'] },
   {
     id: 'portfolio',
     file: 'portfolio/nuxt.config.ts',
@@ -17,6 +23,4 @@ export const projects: Project[] = [
     repo: 'https://github.com/StayeRHub/Portfolio',
     url: 'https://stayerhub.dev/',
   },
-  { id: 'project2', file: 'project-two/index.ts', tags: ['[tag]', '[tag]'] },
-  { id: 'project3', file: 'project-three/index.ts', tags: ['[tag]', '[tag]'] },
 ]

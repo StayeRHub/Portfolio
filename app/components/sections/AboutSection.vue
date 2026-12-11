@@ -20,6 +20,7 @@ const facts = computed(() => [
       <div v-reveal="100" class="about__bio">
         <p>{{ t('about.bio1') }}</p>
         <p>{{ t('about.bio2') }}</p>
+        <p>{{ t('about.bio3') }}</p>
       </div>
 
       <UiWindow v-reveal.scale="200" title="profile.ts" class="about__card">

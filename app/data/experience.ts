@@ -9,5 +9,10 @@ export interface ExperienceItem {
 
 // From the LinkedIn profile. Text lives in i18n/locales/*.json.
 export const experience: ExperienceItem[] = [
-  { id: 'springHotels', start: '2023', end: null, tags: ['full-stack', 'web', 'desktop', 'architecture'] },
+  {
+    id: 'springHotels',
+    start: '2023',
+    end: null,
+    tags: ['vue', 'nuxt', 'node.js', 'express', 'prisma', 'sql server', 'github actions'],
+  },
 ]
