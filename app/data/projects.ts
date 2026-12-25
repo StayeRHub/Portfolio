@@ -8,7 +8,7 @@ export interface Project {
   url?: string
 }
 
-// Work at Spring Hotels Group (internal products: no public links), then this site.
+// Work at Spring Hotels Group (internal products: no public links), then my own: this site and Art.
 // Text lives in i18n/locales/*.json.
 export const projects: Project[] = [
   { id: 'helloSpring', file: 'hello-spring/app.vue', tags: ['guest app', 'ai assistant', 'bi', 'multi-hotel'] },
@@ -22,5 +22,11 @@ export const projects: Project[] = [
     tags: ['nuxt', 'vue', 'typescript'],
     repo: 'https://github.com/StayeRHub/Portfolio',
     url: 'https://stayerhub.dev/',
+  },
+  {
+    id: 'art',
+    file: 'art/index.vue',
+    tags: ['photos', 'videos', 'nuxt', 'cloudflare'],
+    url: 'https://art.stayerhub.dev/',
   },
 ]

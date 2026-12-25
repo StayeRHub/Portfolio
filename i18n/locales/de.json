@@ -113,6 +113,10 @@
       "portfolio": {
         "title": "Portfolio",
         "summary": "Mein eigenes Portfolio, inspiriert von körnigen Kunsthintergründen, dem Design von Apple und Tailwind."
+      },
+      "art": {
+        "title": "Kunst",
+        "summary": "Ein Ort für die Dinge, die ich mache: Fotos, Videos und andere Experimente, als Originaldateien aufbewahrt. Die ganze Seite nimmt die Farben des Werks an, das du gerade ansiehst."
       }
     }
   },

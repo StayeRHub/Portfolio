@@ -113,6 +113,10 @@
       "portfolio": {
         "title": "Portfolio",
         "summary": "My own portfolio, inspired by noisy art backgrounds, Apple's design and Tailwind."
+      },
+      "art": {
+        "title": "Art",
+        "summary": "A home for the things I make: photos, videos and other experiments, kept as the original files. The whole page takes on the colours of the piece you are looking at."
       }
     }
   },

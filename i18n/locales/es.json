@@ -113,6 +113,10 @@
       "portfolio": {
         "title": "Portfolio",
         "summary": "Mi propio portfolio, inspirado en los fondos artísticos con grano, el diseño de Apple y Tailwind."
+      },
+      "art": {
+        "title": "Arte",
+        "summary": "Un lugar para las cosas que hago: fotos, vídeos y otros experimentos, guardados como archivos originales. Toda la página toma los colores de la obra que estás viendo."
       }
     }
   },
